@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="J.A Instalações e Soluções Elétricas em Foz do Iguaçu e região. Instalações elétricas, manutenção, padrão Copel até 200A, iluminação, chuveiros, ventiladores, exaustores, câmeras Wi-Fi, automação residencial com Alexa e interruptores inteligentes."
+  />
+  <meta name="theme-color" content="#0f0f12" />
+  <title>J.A Instalações Elétricas | Eletricista em Foz do Iguaçu</title>
+
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="shortcut icon" href="img/logo.png" />
+
+  <style>
+    :root {
+      --bg: #0d0d10;
+      --bg-2: #16161b;
+      --card: #1b1b21;
+      --line: rgba(255,255,255,0.08);
+      --text: #f4f4f5;
+      --muted: #b8b8c2;
+      --red: #e02020;
+      --red-2: #ff3a3a;
+      --white: #ffffff;
+      --gray: #9a9aa4;
+      --shadow: 0 18px 50px rgba(0,0,0,.35);
+      --radius: 22px;
+      --max: 1180px;
+      --header-h: 78px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #09090b 0%, #111116 100%);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 760px;
+      font-size: 1.05rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(224, 32, 32, 0.12);
+      color: #ffd6d6;
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: .95rem;
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 24px;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: .25s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--red) 0%, var(--red-2) 100%);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(224, 32, 32, 0.30);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(224, 32, 32, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: #fff;
+      border-color: rgba(255,255,255,0.10);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-2px);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(12px);
+      background: rgba(9, 9, 11, 0.78);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .nav {
+      min-height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+      transition: .25s ease;
+    }
+
+    .logo:hover {
+      transform: translateY(-1px);
+    }
+
+    .logo img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #0b0b0e;
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 6px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      min-width: 0;
+    }
+
+    .logo-text strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: .3px;
+    }
+
+    .logo-text span {
+      display: block;
+      font-size: .87rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #dedee6;
+      font-weight: 600;
+      font-size: .95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      transition: .2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--red), var(--red-2));
+      transition: .25s ease;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      color: #fff;
+      font-size: 1.3rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - var(--header-h));
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(9,9,11,.90) 0%, rgba(9,9,11,.74) 38%, rgba(9,9,11,.40) 100%),
+        url('img/iluminacao1.jpeg') center center / cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(224,32,32,.18), transparent 28%),
+        linear-gradient(180deg, rgba(0,0,0,0.10), rgba(0,0,0,0.18));
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      padding: 70px 0;
+      animation: fadeUp .9s ease both;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: .98;
+      margin-bottom: 18px;
+      letter-spacing: -1px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #d7d7df;
+      max-width: 690px;
+      margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .highlight {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      animation: fadeUp .9s ease both;
+    }
+
+    .highlight:nth-child(2) { animation-delay: .08s; }
+    .highlight:nth-child(3) { animation-delay: .16s; }
+
+    .highlight strong {
+      display: block;
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight span {
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 34px;
+      align-items: stretch;
+    }
+
+    .about-card,
+    .service-card,
+    .contact-card,
+    .gallery-card,
+    .cta-box,
+    .guarantee-box,
+    .extra-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .about-card {
+      padding: 28px;
+      animation: fadeUp .8s ease both;
+    }
+
+    .about-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .about-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .about-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .about-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(224,32,32,0.12);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 1.15rem;
+    }
+
+    .about-item p {
+      color: var(--muted);
+    }
+
+    .about-visual {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      animation: fadeUp .9s ease both;
+      animation-delay: .08s;
+      min-height: 100%;
+      height: 100%;
+      aspect-ratio: 4 / 5;
+      background: #0d0d10;
+    }
+
+    .about-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      transition: transform .45s ease;
+    }
+
+    .about-visual:hover img {
+      transform: scale(1.03);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .service-card {
+      padding: 24px;
+      transition: .25s ease;
+      animation: fadeUp .8s ease both;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(224,32,32,0.35);
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      background: rgba(224,32,32,0.12);
+      font-size: 1.4rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: .97rem;
+    }
+
+    .extras-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .extra-card {
+      padding: 24px;
+      transition: .25s ease;
+      animation: fadeUp .8s ease both;
+    }
+
+    .extra-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(224,32,32,0.35);
+    }
+
+    .extra-card h3 {
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .extra-card p {
+      color: var(--muted);
+      font-size: .97rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .gallery-card {
+      overflow: hidden;
+      position: relative;
+      animation: fadeUp .8s ease both;
+      cursor: zoom-in;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      transition: .35s ease;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 18px;
+      background: linear-gradient(180deg, transparent, rgba(0,0,0,0.78));
+    }
+
+    .gallery-overlay strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .gallery-overlay span {
+      color: rgba(255,255,255,.82);
+      font-size: .92rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 26px;
+      margin-top: 34px;
+    }
+
+    .contact-card {
+      padding: 28px;
+      animation: fadeUp .8s ease both;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .contact-item:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-item strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-item span,
+    .contact-item a,
+    .contact-card p {
+      color: var(--muted);
+    }
+
+    .contact-item a:hover {
+      color: #fff;
+    }
+
+    .guarantee-box {
+      padding: 28px;
+      margin-top: 26px;
+      animation: fadeUp .8s ease both;
+    }
+
+    .guarantee-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .guarantee-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .cta-box {
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 100%;
+      background: linear-gradient(135deg, rgba(224, 32, 32, 0.16), rgba(255,255,255,0.03));
+      animation: fadeUp .85s ease both;
+    }
+
+    .cta-box p {
+      color: #dddde5;
+      margin: 14px 0 24px;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #fff;
+      font-weight: 600;
+      transition: .25s ease;
+    }
+
+    .social-link:hover {
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-2px);
+    }
+
+    .mini-note {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 28px 0 38px;
+      background: rgba(0,0,0,0.22);
+    }
+
+    .footer-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: white;
+      box-shadow: 0 18px 35px rgba(0,0,0,.30);
+      z-index: 999;
+      transition: .25s ease;
+      font-size: 1.5rem;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px) scale(1.03);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.88);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 2000;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s ease;
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox img {
+      max-width: min(1100px, 94vw);
+      max-height: 88vh;
+      border-radius: 18px;
+      box-shadow: 0 25px 60px rgba(0,0,0,.45);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 48px;
+      height: 48px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-highlights,
+      .services-grid,
+      .gallery-grid,
+      .contact-grid,
+      .grid-2,
+      .extras-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-visual {
+        aspect-ratio: 16 / 10;
+      }
+
+      .hero {
+        background-position: 72% center;
+      }
+    }
+
+    @media (max-width: 840px) {
+      :root {
+        --header-h: 72px;
+      }
+
+      .nav {
+        min-height: 72px;
+        position: relative;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-text strong {
+        font-size: .95rem;
+      }
+
+      .logo-text span {
+        font-size: .8rem;
+      }
+
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: rgba(15,15,18,.98);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 18px;
+        padding: 10px;
+        box-shadow: var(--shadow);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: .25s ease;
+      }
+
+      .nav-links.open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .nav-links a {
+        padding: 14px 12px;
+        border-radius: 12px;
+      }
+
+      .nav-links a:hover {
+        background: rgba(255,255,255,0.05);
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 34px 0 46px;
+        background:
+          linear-gradient(180deg, rgba(9,9,11,.86) 0%, rgba(9,9,11,.68) 45%, rgba(9,9,11,.78) 100%),
+          url('img/iluminacao1.jpeg') center center / cover no-repeat;
+      }
+
+      .hero-content {
+        max-width: 100%;
+        padding: 24px 0;
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+        line-height: 1.02;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .gallery-grid,
+      .services-grid,
+      .extras-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .about-card,
+      .contact-card,
+      .guarantee-box,
+      .cta-box,
+      .service-card,
+      .extra-card {
+        padding: 22px;
+      }
+
+      .gallery-card img {
+        height: 250px;
+      }
+
+      .about-visual {
+        aspect-ratio: 16 / 10;
+      }
+
+      .footer-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .whatsapp-float {
+        width: 58px;
+        height: 58px;
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        width: min(100% - 22px, var(--max));
+      }
+
+      .badge {
+        font-size: .86rem;
+        padding: 9px 13px;
+      }
+
+      .section-title {
+        font-size: 1.85rem;
+      }
+
+      .section-subtitle,
+      .hero p,
+      .service-card p,
+      .extra-card p,
+      .about-item p,
+      .gallery-overlay span {
+        font-size: .95rem;
+      }
+
+      .highlight {
+        padding: 16px;
+      }
+
+      .hero-highlights {
+        gap: 12px;
+      }
+
+      .gallery-card img {
+        height: 220px;
+      }
+
+      .lightbox {
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#inicio" class="logo">
+        <img src="img/logo.png" alt="Logo J.A Instalações Elétricas" />
+        <div class="logo-text">
+          <strong>J.A Instalações Elétricas</strong>
+          <span>Foz do Iguaçu e região</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" target="_blank" href="https://wa.me/554599917689?text=Olá%20Jean%2C%20encontrei%20seu%20site%20e%20gostaria%20de%20pedir%20um%20orçamento%20elétrico.">
+        Pedir orçamento
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content">
+          <div class="badge">⚡ Atendimento em Foz do Iguaçu e região</div>
+          <h1>Instalações elétricas com segurança, organização e experiência.</h1>
+          <p>
+            A J.A Instalações e Soluções Elétricas realiza serviços residenciais, prediais e comerciais,
+            com foco em padrão Copel, manutenção elétrica, painéis, iluminação, chuveiros, ventiladores,
+            exaustores, câmeras Wi-Fi e automação residencial.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-primary" target="_blank" href="https://wa.me/554599917689?text=Olá%20Jean%2C%20encontrei%20seu%20site%20e%20gostaria%20de%20pedir%20um%20orçamento%20elétrico.">
+              Chamar no WhatsApp
+            </a>
+            <a class="btn btn-secondary" href="#galeria">Ver serviços realizados</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight">
+              <strong>9 anos</strong>
+              <span>de experiência em serviços elétricos</span>
+            </div>
+            <div class="highlight">
+              <strong>Até 00h</strong>
+              <span>atendimento para emergências</span>
+            </div>
+            <div class="highlight">
+              <strong>Até 200A</strong>
+              <span>instalação de padrão Copel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="sobre">
+      <div class="container grid-2">
+        <div class="about-card">
+          <div class="badge">Sobre o profissional</div>
+          <h2 class="section-title">Serviço elétrico profissional para residências, comércios e obras.</h2>
+          <p class="section-subtitle">
+            Jean atua há 9 anos na área elétrica, atendendo instalações completas, manutenção, reparos e serviços técnicos com foco em segurança, organização e execução correta.
+          </p>
+
+          <div class="about-list">
+            <div class="about-item">
+              <div class="about-icon">⚙️</div>
+              <div>
+                <strong>Especialidade ampla</strong>
+                <p>Atendimento em serviços elétricos residenciais, prediais e comerciais, desde instalação até manutenção preventiva.</p>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <div class="about-icon">👷</div>
+              <div>
+                <strong>Execução própria</strong>
+                <p>Conta com ajudante quando necessário, mas o próprio Jean realiza o serviço para garantir qualidade e acompanhamento.</p>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <div class="about-icon">🚨</div>
+              <div>
+                <strong>Atendimento emergencial</strong>
+                <p>Atende emergências até meia-noite e, sempre que possível, busca encaixe no mesmo dia.</p>
+              </div>
+            </div>
+
+            <div class="about-item">
+              <div class="about-icon">📅</div>
+              <div>
+                <strong>Prazo de resposta</strong>
+                <p>Em média, orçamentos em até 2 dias, com prioridade maior para situações urgentes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <img src="img/iluminacao3.jpeg" alt="Projeto de iluminação realizado pela J.A Instalações Elétricas" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="servicos">
+      <div class="container">
+        <div class="badge">Serviços realizados</div>
+        <h2 class="section-title">Soluções elétricas para diferentes tipos de necessidade.</h2>
+        <p class="section-subtitle">
+          Desde instalação de padrão de entrada até projetos de iluminação, painéis organizados, câmeras e automação residencial, a J.A atende serviços elétricos essenciais para casa, comércio e obra.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Padrão Copel até 200A</h3>
+            <p>Instalação de padrão de energia com organização, segurança e preparação correta para alimentação do imóvel.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">💡</div>
+            <h3>Iluminação e perfis de LED</h3>
+            <p>Instalação de iluminação decorativa, técnica e funcional em ambientes internos, externos e comerciais.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🧰</div>
+            <h3>Manutenção elétrica</h3>
+            <p>Reparos, manutenção preventiva, troca de componentes e correções em instalações residenciais e comerciais.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🔲</div>
+            <h3>Quadros e painéis</h3>
+            <p>Montagem e organização de painéis com disjuntores, barramentos e distribuição elétrica profissional.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🚿</div>
+            <h3>Chuveiros e aquecedores</h3>
+            <p>Instalação de chuveiros, duchas, boilers e adequações elétricas para funcionamento seguro do equipamento.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🌀</div>
+            <h3>Ventiladores, exaustores e coifas</h3>
+            <p>Instalação e manutenção de equipamentos elétricos de ventilação e apoio em residências e comércios.</p>
+          </article>
+        </div>
+
+        <div class="extras-grid">
+          <article class="extra-card">
+            <div class="service-icon">📷</div>
+            <h3>Câmeras de segurança Wi-Fi</h3>
+            <p>Instalação de câmeras para monitoramento residencial e comercial, com foco em praticidade e segurança.</p>
+          </article>
+
+          <article class="extra-card">
+            <div class="service-icon">🏠</div>
+            <h3>Automação residencial com Alexa</h3>
+            <p>Integração de dispositivos e comandos inteligentes para tornar o ambiente mais moderno e funcional.</p>
+          </article>
+
+          <article class="extra-card">
+            <div class="service-icon">🎛️</div>
+            <h3>Interruptores inteligentes</h3>
+            <p>Instalação e configuração de interruptores smart para iluminação automatizada e controle por aplicativo ou voz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="galeria">
+      <div class="container">
+        <div class="badge">Galeria de serviços</div>
+        <h2 class="section-title">Alguns trabalhos realizados.</h2>
+        <p class="section-subtitle">
+          Instalações, iluminação, padrões de energia e painéis organizados que mostram a qualidade e a variedade dos serviços executados.
+        </p>
+
+        <div class="gallery-grid">
+          <article class="gallery-card" data-image="img/iluminacao2.jpeg">
+            <img src="img/iluminacao2.jpeg" alt="Iluminação em espaço automotivo" />
+            <div class="gallery-overlay">
+              <strong>Iluminação técnica</strong>
+              <span>Projeto com alta presença visual e acabamento profissional.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/iluminacao3.jpeg">
+            <img src="img/iluminacao3.jpeg" alt="Iluminação interna embutida e indireta" />
+            <div class="gallery-overlay">
+              <strong>Ambiente interno</strong>
+              <span>Iluminação embutida e indireta para acabamento elegante.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/iluminacao4.jpeg">
+            <img src="img/iluminacao4.jpeg" alt="Lustre instalado em ambiente interno" />
+            <div class="gallery-overlay">
+              <strong>Instalação decorativa</strong>
+              <span>Lustre com destaque visual e execução cuidadosa.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/padrao1.jpeg">
+            <img src="img/padrao1.jpeg" alt="Padrão de energia instalado" />
+            <div class="gallery-overlay">
+              <strong>Padrão de entrada</strong>
+              <span>Instalação preparada para distribuição segura da energia.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/padrao2.jpeg">
+            <img src="img/padrao2.jpeg" alt="Padrão elétrico organizado" />
+            <div class="gallery-overlay">
+              <strong>Organização e segurança</strong>
+              <span>Cabos e componentes montados com identificação visual.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/padrao3.jpeg">
+            <img src="img/padrao3.jpeg" alt="Medidor e disjuntor em padrão elétrico" />
+            <div class="gallery-overlay">
+              <strong>Padrão Copel</strong>
+              <span>Execução ideal para residências e obras com maior demanda.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/painel1.jpeg">
+            <img src="img/painel1.jpeg" alt="Painel elétrico organizado" />
+            <div class="gallery-overlay">
+              <strong>Painel de distribuição</strong>
+              <span>Montagem limpa e funcional para controle dos circuitos.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/painel2.jpeg">
+            <img src="img/painel2.jpeg" alt="Painel elétrico com disjuntores" />
+            <div class="gallery-overlay">
+              <strong>Quadro elétrico</strong>
+              <span>Disjuntores, barramentos e distribuição bem definida.</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-image="img/painel3.jpeg">
+            <img src="img/painel3.jpeg" alt="Painel elétrico embutido" />
+            <div class="gallery-overlay">
+              <strong>Acabamento técnico</strong>
+              <span>Instalação organizada com visual profissional.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contato">
+      <div class="container">
+        <div class="badge">Contato e garantias</div>
+        <h2 class="section-title">Fale direto com o Jean e solicite seu orçamento.</h2>
+        <p class="section-subtitle">
+          Atendimento em Foz do Iguaçu e região para serviços elétricos residenciais, prediais e comerciais.
+        </p>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-card">
+              <div class="contact-item">
+                <div class="about-icon">📞</div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a target="_blank" href="https://wa.me/554599917689?text=Olá%20Jean%2C%20encontrei%20seu%20site%20e%20gostaria%20de%20pedir%20um%20orçamento%20elétrico.">(45) 9991-7689</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="about-icon">📍</div>
+                <div>
+                  <strong>Região de atendimento</strong>
+                  <span>Foz do Iguaçu e região</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="about-icon">⏰</div>
+                <div>
+                  <strong>Atendimento emergencial</strong>
+                  <span>Até 00:00, conforme disponibilidade</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="about-icon">📘</div>
+                <div>
+                  <strong>Facebook</strong>
+                  <a target="_blank" href="https://www.facebook.com/jean.david.do.amaral.2025">Acessar perfil</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="about-icon">📸</div>
+                <div>
+                  <strong>Instagram</strong>
+                  <a target="_blank" href="https://www.instagram.com/eletricistajean224?utm_source=qr&amp;igsh=MTB6YnNmeGdwNmZ5bg%3D%3D">Acessar perfil</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="guarantee-box">
+              <h3>Garantia dos serviços</h3>
+              <div class="guarantee-list">
+                <div class="guarantee-item">
+                  <span>✔️</span>
+                  <p><strong>3 meses de garantia</strong> em serviços de manutenção elétrica.</p>
+                </div>
+                <div class="guarantee-item">
+                  <span>✔️</span>
+                  <p><strong>10 meses de garantia</strong> em obras novas executadas do começo ao fim.</p>
+                </div>
+                <div class="guarantee-item">
+                  <span>✔️</span>
+                  <p>A garantia considera uso de material adequado e execução correta do serviço.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-box">
+            <div>
+              <h3 style="font-size:2rem; line-height:1.1;">Precisando de eletricista para instalação, manutenção, automação ou emergência?</h3>
+              <p>
+                Chame agora no WhatsApp para tirar dúvidas, pedir orçamento e verificar disponibilidade de atendimento.
+              </p>
+            </div>
+
+            <div>
+              <a class="btn btn-primary" style="width:100%;" target="_blank" href="https://wa.me/554599917689?text=Olá%20Jean%2C%20encontrei%20seu%20site%20e%20gostaria%20de%20pedir%20um%20orçamento%20elétrico.">
+                Solicitar orçamento pelo WhatsApp
+              </a>
+              <div class="socials">
+                <a class="social-link" target="_blank" href="tel:+554599917689">📞 Ligar agora</a>
+                <a class="social-link" target="_blank" href="https://www.facebook.com/jean.david.do.amaral.2025">📘 Facebook</a>
+                <a class="social-link" target="_blank" href="https://www.instagram.com/eletricistajean224?utm_source=qr&amp;igsh=MTB6YnNmeGdwNmZ5bg%3D%3D">📸 Instagram</a>
+              </div>
+              <p class="mini-note">Atendimento com foco em residências, prédios, comércios e obras.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <p>© 2026 J.A Instalações e Soluções Elétricas. Todos os direitos reservados.</p>
+      <p>Foz do Iguaçu e região • WhatsApp: (45) 99991-7689</p>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/554599917689?text=Olá%20Jean%2C%20encontrei%20seu%20site%20e%20gostaria%20de%20pedir%20um%20orçamento%20elétrico."
+    target="_blank"
+    aria-label="Falar no WhatsApp"
+    title="Falar no WhatsApp"
+  >
+    ✆
+  </a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">✕</button>
+    <img id="lightboxImg" src="" alt="Imagem ampliada da galeria" />
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      menuToggle.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.textContent = '☰';
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.gallery-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const image = card.getAttribute('data-image');
+        lightboxImg.src = image;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
